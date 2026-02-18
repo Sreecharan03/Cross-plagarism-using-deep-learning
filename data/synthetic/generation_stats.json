@@ -1,0 +1,9 @@
+{
+  "total_pairs": 792,
+  "direct_copy": 200,
+  "paraphrased": 300,
+  "cross_lingual": 92,
+  "semantic": 200,
+  "source_articles_english": 863,
+  "source_articles_hindi": 46
+}

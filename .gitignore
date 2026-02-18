@@ -1,0 +1,37 @@
+# Large FastText pre-trained embedding files (GBs)
+embeddings/cc.en.300.vec
+embeddings/cc.en.300.vec.gz
+embeddings/cc.hi.300.vec
+embeddings/cc.hi.300.vec.gz
+
+# Large pre-aligned MUSE vectors (GBs)
+embeddings/aligned_embeddings/wiki.en.align.vec
+embeddings/aligned_embeddings/wiki.hi.align.vec
+
+# Large pickled FastText embeddings (200MB+)
+embeddings/fasttext_english.pkl
+embeddings/fasttext_hindi.pkl
+embeddings/aligned_embeddings/aligned_hindi_fasttext.pkl
+embeddings/aligned_embeddings/aligned_hindi_fasttext_final.pkl
+embeddings/aligned_embeddings/muse_english_aligned.pkl
+embeddings/aligned_embeddings/muse_hindi_aligned.pkl
+
+# Large Word2Vec numpy arrays (85MB each)
+embeddings/word2vec_english.model.wv.vectors.npy
+embeddings/word2vec_english.model.syn1neg.npy
+embeddings/word2vec_english_vectors.pkl
+
+# Large processed dataset (64MB)
+data/processed/english_processed.json
+
+# Large training datasets pickle (365MB)
+models/datasets.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
